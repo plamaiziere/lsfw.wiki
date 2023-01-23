@@ -6,8 +6,6 @@ run scripts within lsfw.
 
 Groovy : <http://groovy.codehaus.org/>
 
-\<note important\>Groovy support is work in progress !\</note\>
-
 ## lsfw's scripts
 
 There are few scripts provided by lsfw in the /groovy directory of the
