@@ -6,7 +6,7 @@ Lsfw is written in Java and is provided in a Java 'jar' file containing
 all the needed dependencies. So just download the jar file from the
 sourcesup server at <https://sourcesup.renater.fr/projects/jtacl/>
 
-Lsfw needs a Java virtual machine version \>= 1.6 to be executed. It has
+Lsfw needs a Java virtual machine version \>= 17 to be executed. It has
 been tested with the Sun HotSpot virtual machine (on a Solaris sparc)
 and with OpenJDK16 (on FreeBSD/i386 & amd64). It should work on Windows
 too (not tested at all).
@@ -15,15 +15,13 @@ To execute Lsfw:
 
     $ java -jar /path/lsfw-1.0-SNAPSHOT-jar-with-dependencies.jar [lsfw command line options]
 
-\<note warning\>If lsfw crashes and produces a lot of lines involving
+:warning: If lsfw crashes and produces a lot of lines involving
 partboiled, increase the stack size of the java virtual machine with the
 option -XssNNNm (-Xss32m ie 32 MBytes should be fine).
 
     Error like: at org.parboiled.MatcherContext.runMatcher(MatcherContext.java:338)
 
     $ java -Xss32m -jar /path/....
-
-\</note\>
 
 In this documentation, I consider that a shell alias 'lsfw' is defined
 and allows to run Lsfw easily.
@@ -32,12 +30,11 @@ Example for the tcsh shell, using rlwrap to run java:
 
     alias lsfw rlwrap java -jar /path/lsfw-1.0-SNAPSHOT-jar-with-dependencies.jar
 
-\<note tip\> Lsfw is text-based and uses the standard input.
+:information_source: Lsfw is text-based and uses the standard input.
 Unfortunately it does not permit the editing of keyboard input. rlwrap
 is a small tool, a readline wrapper, to allow the editing of keyboard
 input for any command. I strongly suggest to use it. rlwrap is available
 on many Unix like systems: <http://freshmeat.net/projects/rlwrap/>
-\</note\>
 
 ## Configuration
 
