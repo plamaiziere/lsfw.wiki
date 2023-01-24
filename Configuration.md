@@ -7,7 +7,7 @@ There is no release for Lsfw. Clone the repository and build lsfw using Maven. T
     $ mvn assembly:assembly
 
 This produces a Java 'jar' file containing all the needed dependencies.
-Lsfw needs a Java virtual machine version \>= 17 to be executed.
+Lsfw needs a Java virtual machine version \>= 11 to be executed.
 
 To execute Lsfw:
 
