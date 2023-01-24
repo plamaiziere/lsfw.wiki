@@ -158,4 +158,4 @@ group_name is specified, displays the rules of the security group
 
 #### xref
 
-See [xref command](/public/xrefip).
+See [[Cross references|Equipment-Cross-references]].

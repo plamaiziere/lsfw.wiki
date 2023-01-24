@@ -259,4 +259,4 @@ Displays a short help.
 
 #### xref
 
-See [xref command](/public/xrefip).
+See [[Cross references|Equipment-Cross-references]].

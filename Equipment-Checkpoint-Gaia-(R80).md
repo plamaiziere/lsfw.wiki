@@ -159,4 +159,4 @@ checkpoint services. Or displays the service 'service_name'.
 
 #### xref
 
-See [xref command](/public/xrefip).
+See [[Cross references|Equipment-Cross-references]].

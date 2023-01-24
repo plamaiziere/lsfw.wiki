@@ -161,4 +161,4 @@ examples:
 
 #### xref
 
-See [xref command](/public/xrefip).
+See [[Cross references|Equipment-Cross-references]].

@@ -51,7 +51,7 @@ Output the names of a Pix equipment named "pixfw" :
 
 ### equipment xref ip
 
-see [xref command](/public/xrefip)
+see [[Cross references|Equipment-Cross-references]]
 
 ### exit
 
