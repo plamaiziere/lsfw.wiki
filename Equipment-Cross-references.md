@@ -94,12 +94,15 @@ from\|to\|other allows to filter on the service's type. The service's type
 
 Examples:
 
-Output references of the service tcp/ssh  
+Output references of the service tcp/ssh
+
     xref service proto tcp ssh
 
-output references for "source" service range 22..1024  
+output references for "source" service range 22..1024   
+
     xref service from (ssh,1024)
 
 
-Example with a PacketFilter equipment named "PF":  
+Example with a PacketFilter equipment named "PF":
+
     lsfw> equipment PF xref service
