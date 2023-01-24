@@ -129,7 +129,7 @@ For more information on the topology, see also [How it
 works](howitworks).
 
 Examples:  
-[[/images/topologie2.png|Example]]
+[[images/topologie2.png]]
   
 We have two routers, each one owns a private network of IP address
 10.0.0.0/24. The default behavior is to link these two networks by one
