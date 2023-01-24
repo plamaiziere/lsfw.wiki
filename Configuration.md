@@ -86,7 +86,7 @@ Example:
 [[Fortinet Fortigate firewall module|Equipment Fortinet Fortigate]]  
 [[OpenBSD Packet Filter (PF) module|Equipment Packet Filter]]  
 [[Cisco PIX/FWSM module|Equipment Cisco PIX FSWM]]  
-[[Proxmox VE Firewall||Equipment-Proxmox-VE-Firewall]]  
+[[Proxmox VE Firewall|Equipment Proxmox VE Firewall]]  
 [[Simple router module|Equipment Simple Router]]  
 
 ### Topology
