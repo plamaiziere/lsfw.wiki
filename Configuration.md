@@ -2,21 +2,19 @@
 
 ## Installation
 
-Lsfw is written in Java and is provided in a Java 'jar' file containing
-all the needed dependencies. So just download the jar file from the
-sourcesup server at <https://sourcesup.renater.fr/projects/jtacl/>
+There is no release for Lsfw. Clone the repository and build lsfw using Maven. To produce the jar file, use the goal assembly:assembly
 
-Lsfw needs a Java virtual machine version \>= 17 to be executed. It has
-been tested with the Sun HotSpot virtual machine (on a Solaris sparc)
-and with OpenJDK16 (on FreeBSD/i386 & amd64). It should work on Windows
-too (not tested at all).
+    $ mvn assembly:assembly
+
+This produces a Java 'jar' file containing all the needed dependencies.
+Lsfw needs a Java virtual machine version \>= 17 to be executed.
 
 To execute Lsfw:
 
     $ java -jar /path/lsfw-1.0-SNAPSHOT-jar-with-dependencies.jar [lsfw command line options]
 
 :warning: If lsfw crashes and produces a lot of lines involving
-partboiled, increase the stack size of the java virtual machine with the
+the parboiled library, increase the stack size of the java virtual machine with the
 option -XssNNNm (-Xss32m ie 32 MBytes should be fine).
 
     Error like: at org.parboiled.MatcherContext.runMatcher(MatcherContext.java:338)
