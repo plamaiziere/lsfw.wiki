@@ -80,14 +80,14 @@ Example:
 
 #### Equipments available
 
-[Checkpoint firewall module](/public/checkpoint)  
-[Checkpoint firewall module R80](/public/checkpointr80)  
-[Cisco router module](/public/ciscorouter)  
-[Fortinet Fortigate firewall module](/public/fortigate)  
-[OpenBSD Packet Filter (PF) module](/public/packetfilter)  
-[Cisco PIX/FWSM module](/public/pix)  
-[Proxmox VE Firewall](/public/proxmox)  
-[Simple router module](/public/simplerouter)  
+[[Checkpoint firewall module|Equipment-Checkpoint-Gaia--(before-R80)]]  
+[[Checkpoint firewall module R80|Equipment Checkpoint Gaia (R80)]]  
+[[Cisco router module|Equipment Cisco IOS router]]  
+[[Fortinet Fortigate firewall module|Equipment Fortinet Fortigate]]  
+[[OpenBSD Packet Filter (PF) module|Equipment Packet Filter]]  
+[[Cisco PIX/FWSM module|Equipment Cisco PIX FSWM]]  
+[[Proxmox VE Firewall||Equipment Proxmox VE Firewall]]  
+[[Simple router module|Equipment Simple Router]]  
 
 ### Topology
 
