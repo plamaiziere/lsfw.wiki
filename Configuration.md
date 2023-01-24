@@ -2,21 +2,19 @@
 
 ## Installation
 
-Lsfw is written in Java and is provided in a Java 'jar' file containing
-all the needed dependencies. So just download the jar file from the
-sourcesup server at <https://sourcesup.renater.fr/projects/jtacl/>
+There is no release for Lsfw. Clone the repository and build lsfw using Maven. To produce the jar file, use the goal assembly:assembly
 
-Lsfw needs a Java virtual machine version \>= 17 to be executed. It has
-been tested with the Sun HotSpot virtual machine (on a Solaris sparc)
-and with OpenJDK16 (on FreeBSD/i386 & amd64). It should work on Windows
-too (not tested at all).
+    $ mvn assembly:assembly
+
+This produces a Java 'jar' file containing all the needed dependencies.
+Lsfw needs a Java virtual machine version \>= 17 to be executed.
 
 To execute Lsfw:
 
     $ java -jar /path/lsfw-1.0-SNAPSHOT-jar-with-dependencies.jar [lsfw command line options]
 
 :warning: If lsfw crashes and produces a lot of lines involving
-partboiled, increase the stack size of the java virtual machine with the
+the parboiled library, increase the stack size of the java virtual machine with the
 option -XssNNNm (-Xss32m ie 32 MBytes should be fine).
 
     Error like: at org.parboiled.MatcherContext.runMatcher(MatcherContext.java:338)
@@ -81,17 +79,15 @@ Example:
     />
 
 #### Equipments available
-![topolgie2](https://user-images.githubusercontent.com/2207212/214269560-9d80e9e0-01ab-4381-8cba-f1e04378d885.png)
 
-
-[Checkpoint firewall module](/public/checkpoint)  
-[Checkpoint firewall module R80](/public/checkpointr80)  
-[Cisco router module](/public/ciscorouter)  
-[Fortinet Fortigate firewall module](/public/fortigate)  
-[OpenBSD Packet Filter (PF) module](/public/packetfilter)  
-[Cisco PIX/FWSM module](/public/pix)  
-[Proxmox VE Firewall](/public/proxmox)  
-[Simple router module](/public/simplerouter)  
+[[Checkpoint firewall module|Equipment-Checkpoint-Gaia--(before-R80)]]  
+[[Checkpoint firewall module R80|Equipment Checkpoint Gaia (R80)]]  
+[[Cisco router module|Equipment Cisco IOS router]]  
+[[Fortinet Fortigate firewall module|Equipment Fortinet Fortigate]]  
+[[OpenBSD Packet Filter (PF) module|Equipment Packet Filter]]  
+[[Cisco PIX/FWSM module|Equipment Cisco PIX FSWM]]  
+[[Proxmox VE Firewall|Equipment Proxmox VE Firewall]]  
+[[Simple router module|Equipment Simple Router]]  
 
 ### Topology
 
@@ -129,7 +125,7 @@ For more information on the topology, see also [How it
 works](howitworks).
 
 Examples:  
-[[images/topologie2.png]]
+![topolgie2](https://user-images.githubusercontent.com/2207212/214269560-9d80e9e0-01ab-4381-8cba-f1e04378d885.png)
   
 We have two routers, each one owns a private network of IP address
 10.0.0.0/24. The default behavior is to link these two networks by one

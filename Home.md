@@ -3,8 +3,7 @@
 Lsfw uses the configuration of the network equipments and builds a
 (light) model of the network described by these equipments.  
 This allows to probe for access-list matching all over the network,
-doing routing, fire-walling or packet transformation (such as NAT, but
-this is not yet implemented).
+doing routing, fire-walling or packet transformation (with limitations).
 
 Lsfw is intended to be easily extended and flexible.
 
