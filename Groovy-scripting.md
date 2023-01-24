@@ -54,6 +54,6 @@ Example:
 ## binding between lsfw and groovy
 
 Before calling a script or the groovy console, lsfw populates the groovy
-variable "lsfw". See the javadoc of the class "LsfwBinding".
+variable "lsfw". See the source of the class "LsfwBinding".
 
-[LsfwBinding](https://sourcesup.renater.fr/jtacl/apidocs/fr/univrennes1/cri/jtacl/shell/LsfwBinding.html)
+[LsfwBinding](https://raw.githubusercontent.com/plamaiziere/lsfw/main/src/main/java/fr/univrennes1/cri/jtacl/shell/LsfwBinding.java)
