@@ -37,7 +37,7 @@ Example:
 
 #### Routes
 
-See [Common routing options](commonrouting).
+See [[Common routing options|Equipment-Common-Routing]].
 
 #### Options
 

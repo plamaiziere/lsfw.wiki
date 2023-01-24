@@ -88,8 +88,7 @@ Example:
 
 #### Routes declaration
 
-Routes can be added using the [Common routing
-options](/public/commonrouting).
+Routes can be added using the [[Common routing options|Equipment-Common-Routing]]
 
 ### Features
 

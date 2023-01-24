@@ -59,8 +59,7 @@ skipped. If the option -blackhole is specified, a null route is added.
 
     <routes-file filename="path/to/file />
 
-Routes can also be added using the [Common routing
-options](/public/commonrouting).
+Routes can also be added using the [[Common routing options|Equipment-Common-Routing]]
 
 #### File name mapping
 
