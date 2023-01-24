@@ -13,7 +13,7 @@ svn repository. They are mostly intented to test groovy within lsfw but
 can be useful. They are not part of the lsfw's .jar file and you have to
 copy them on a local directory.
 
-<https://raw.githubusercontent.com/plamaiziere/lsfw/main/groovy/>
+<https://github.com/plamaiziere/lsfw/tree/main/groovy>
 
 Each script has a small "usage" help, just run the script without
 argument. You can read the source too.
