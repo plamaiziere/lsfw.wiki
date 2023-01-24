@@ -12,7 +12,7 @@ objects in JSON format to a single file. Objects and are retrieved via
 the Fortigate REST API.
 
 See
-<https://subversion.renater.fr/anonscm/svn/jtacl/trunk/jtacl/tools/fortigate/>
+<https://raw.githubusercontent.com/plamaiziere/lsfw/main/tools/fortigate/>
 
 ### Configuration
 
@@ -137,7 +137,7 @@ Lsfw doesn't do any port translation.
 
 ### Configuration template
 
-<https://subversion.renater.fr/anonscm/svn/jtacl/trunk/jtacl/doc/config/fortigate.xml>
+<https://raw.githubusercontent.com/plamaiziere/lsfw/main/doc/config/fortigate.xml>
 
 ### Equipment specific shell command
 

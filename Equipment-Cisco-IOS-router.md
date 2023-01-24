@@ -153,7 +153,7 @@ time-range, fragments, and log.
 
 ### Configuration template
 
-<https://subversion.renater.fr/anonscm/svn/jtacl/trunk/jtacl/doc/config/ciscorouter.xml>
+<https://raw.githubusercontent.com/plamaiziere/lsfw/main/doc/config/ciscorouter.xml>
 
 ### Equipment specific shell command
 

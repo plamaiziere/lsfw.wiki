@@ -11,7 +11,7 @@ OpenBSD and Packet Filter, protecting the internal network and a DMZ.
 
 The files for this tutorial are available in the doc/tutorial directory:
 
-[tutorial](https://subversion.renater.fr/anonscm/svn/jtacl/trunk/jtacl/doc/tutorial/)
+[tutorial](https://raw.githubusercontent.com/plamaiziere/lsfw/main/doc/tutorial/)
 
 ## Main configuration of Jtacl
 

@@ -42,4 +42,4 @@ specified in the attribute value.
 
 ## Configuration template
 
-<https://subversion.renater.fr/anonscm/svn/jtacl/trunk/jtacl/doc/config/options.xml>
+<https://raw.githubusercontent.com/plamaiziere/lsfw/main/doc/config/options.xml>

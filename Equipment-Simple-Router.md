@@ -45,4 +45,4 @@ The Simple router module does not handle any option.
 
 ### Configuration template
 
-<https://subversion.renater.fr/anonscm/svn/jtacl/trunk/jtacl/doc/config/simplerouter.xml>
+<https://raw.githubusercontent.com/plamaiziere/lsfw/main/doc/config/simplerouter.xml>

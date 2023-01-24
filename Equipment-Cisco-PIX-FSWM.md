@@ -134,7 +134,7 @@ source or in the destination but other specifications are supported.
 
 ### Configuration template
 
-<https://subversion.renater.fr/anonscm/svn/jtacl/trunk/jtacl/doc/config/ciscopix.xml>
+<https://raw.githubusercontent.com/plamaiziere/lsfw/main/doc/config/ciscopix.xml>
 
 ### Equipment specific shell command
 

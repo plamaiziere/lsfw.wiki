@@ -250,7 +250,7 @@ XML entity.
 
 ### Configuration template
 
-<https://subversion.renater.fr/anonscm/svn/jtacl/trunk/jtacl/doc/config/packetfilter.xml>
+<https://raw.githubusercontent.com/plamaiziere/lsfw/main/doc/config/packetfilter.xml>
 
 ### Equipment specific shell command
 

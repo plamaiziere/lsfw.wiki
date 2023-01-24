@@ -155,7 +155,7 @@ Lsfw does not handle implied checkpoint rules.
 
 ### Configuration template
 
-<https://subversion.renater.fr/anonscm/svn/jtacl/trunk/jtacl/doc/config/checkpoint.xml>
+<https://raw.githubusercontent.com/plamaiziere/lsfw/main/doc/config/checkpoint.xml>
 
 ### Equipment specific shell command
 

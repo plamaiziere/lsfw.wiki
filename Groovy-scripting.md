@@ -13,7 +13,7 @@ svn repository. They are mostly intented to test groovy within lsfw but
 can be useful. They are not part of the lsfw's .jar file and you have to
 copy them on a local directory.
 
-<https://subversion.renater.fr/anonscm/svn/jtacl/trunk/jtacl/groovy/>
+<https://raw.githubusercontent.com/plamaiziere/lsfw/main/groovy/>
 
 Each script has a small "usage" help, just run the script without
 argument. You can read the source too.
@@ -31,7 +31,7 @@ path: the path to the script. scriptname: name of the script.
 Example:
 
 Runs the groovy script
-[srvbyport.groovy](https://subversion.renater.fr/anonscm/svn/jtacl/trunk/jtacl/groovy/srvbyport.groovy)
+[srvbyport.groovy](https://raw.githubusercontent.com/plamaiziere/lsfw/main/groovy/srvbyport.groovy)
 in '/path/to/script' with arguments '80 110 25'
 
     lsfw> groovy /path/to/script srvbyport.groovy 80 110 25

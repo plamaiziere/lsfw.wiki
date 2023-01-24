@@ -14,7 +14,7 @@ uses an ad hoc tool writen in python which outputs rules and objects in
 JSON format to a single file.
 
 See
-<https://subversion.renater.fr/anonscm/svn/jtacl/trunk/jtacl/tools/checkpoint/get-ckp-policies/>
+<https://raw.githubusercontent.com/plamaiziere/lsfw/main/tools/checkpoint/get-ckp-policies/>
 
 ### Configuration
 
@@ -135,7 +135,7 @@ Lsfw does not handle implied checkpoint rules.
 
 ### Configuration template
 
-<https://subversion.renater.fr/anonscm/svn/jtacl/trunk/jtacl/doc/config/checkpoint.xml>
+<https://raw.githubusercontent.com/plamaiziere/lsfw/main/doc/config/checkpoint.xml>
 
 ### Equipment specific shell command
 

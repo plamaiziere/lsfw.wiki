@@ -82,4 +82,4 @@ Example:
 
 ## Configuration template
 
-<https://subversion.renater.fr/anonscm/svn/jtacl/trunk/jtacl/doc/config/routing.xml>
+<https://raw.githubusercontent.com/plamaiziere/lsfw/main/doc/config/routing.xml>

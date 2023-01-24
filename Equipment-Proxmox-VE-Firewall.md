@@ -47,7 +47,7 @@ documentation for the format of the lsfw configuration file for a guest.
 
 ##### Configuration template
 
-<https://subversion.renater.fr/anonscm/svn/jtacl/trunk/jtacl/doc/config/proxmox-host.xml>
+<https://raw.githubusercontent.com/plamaiziere/lsfw/main/doc/config/proxmox-host.xml>
 
 #### Guest Configuration
 
@@ -91,7 +91,7 @@ options](/public/commonrouting).
 
 ##### Configuration template
 
-<https://subversion.renater.fr/anonscm/svn/jtacl/trunk/jtacl/doc/config/proxmox-guest.xml>
+<https://raw.githubusercontent.com/plamaiziere/lsfw/main/doc/config/proxmox-guest.xml>
 
 ### Features
 

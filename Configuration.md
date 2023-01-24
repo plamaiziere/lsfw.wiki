@@ -156,28 +156,28 @@ need any configuration\</note\>
 #### services database
 
 Built-in file:
-<https://subversion.renater.fr/anonscm/svn/jtacl/trunk/jtacl/src/main/resources/ip/services>  
+<https://raw.githubusercontent.com/plamaiziere/lsfw/main/src/main/resources/ip/services>  
 Configuration:  
 \<services filename="/pathtofile/services" /\>
 
 #### protocols database
 
 Built-in file:
-<https://subversion.renater.fr/anonscm/svn/jtacl/trunk/jtacl/src/main/resources/ip/protocols>  
+<https://raw.githubusercontent.com/plamaiziere/lsfw/main/src/main/resources/ip/protocols>  
 Configuration:  
 \<protocols filename="/pathtofile/protocols" /\>
 
 #### icmp (Ipv4) database
 
 Built-in file:
-<https://subversion.renater.fr/anonscm/svn/jtacl/trunk/jtacl/src/main/resources/ip/icmp>  
+<https://raw.githubusercontent.com/plamaiziere/lsfw/main/src/main/resources/ip/icmp>  
 Configuration:  
 \<icmp4 filename="/pathtofile/icmp" /\>
 
 #### icmp (Ipv6) database
 
 Built-in file:
-<https://subversion.renater.fr/anonscm/svn/jtacl/trunk/jtacl/src/main/resources/ip/icmp6>  
+<https://raw.githubusercontent.com/plamaiziere/lsfw/main/src/main/resources/ip/icmp6>  
 Configuration:  
 \<icmp6 filename="/pathtofile/icmp6" /\>
 
@@ -206,4 +206,4 @@ the help of the probe command.
 
 ### Configuration template
 
-<https://subversion.renater.fr/anonscm/svn/jtacl/trunk/jtacl/doc/config/jtacl.xml>
+<https://raw.githubusercontent.com/plamaiziere/lsfw/main/doc/config/jtacl.xml>
