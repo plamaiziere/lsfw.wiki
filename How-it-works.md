@@ -40,7 +40,8 @@ The network is described by several entities:
 of all the **NetworkLink** describes the topology of the network.
 
 *UML diagram of the network*  
-![UML diagram of the network](/public/network-uml.png)
+
+![UML diagram of the network](https://user-images.githubusercontent.com/2207212/214279500-4dd7e1c9-39b2-447e-9633-cf80bf3f2189.png)
 
 *Example of a network and its representation*  
 
