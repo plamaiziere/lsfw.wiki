@@ -11,7 +11,7 @@ OpenBSD and Packet Filter, protecting the internal network and a DMZ.
 
 The files for this tutorial are available in the doc/tutorial directory:
 
-[tutorial](https://raw.githubusercontent.com/plamaiziere/lsfw/main/doc/tutorial/)
+[tutorial](https://github.com/plamaiziere/lsfw/main/doc/tutorial/)
 
 ## Main configuration of Jtacl
 
