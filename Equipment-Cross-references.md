@@ -84,9 +84,9 @@ should be quoted by " :
 -  %r port range of this service.
 -  %t the type of this reference (FROM/TO/OTHER).
 
-proto (TCP\|UDP) allows to filter on the service's protocols.
+proto (TCP|UDP) allows to filter on the service's protocols.
 
-from\|to\|other allows to filter on the service's type. The service's type
+from|to|other allows to filter on the service's type. The service's type
   specifies where the service is used:  
     - from: as a source service  
     - to: as a destination service  
