@@ -7,10 +7,10 @@ R1 is a Cisco router, R1 is connected to R2 and P1. R2 is the router of
 an other entity but we don't manage its rules. P1 is a firewall based on
 OpenBSD and Packet Filter, protecting the internal network and a DMZ.
 
-![](/public/tutonetwork.png)
+![Example](https://user-images.githubusercontent.com/2207212/214278857-62a8da7e-d3a9-4671-99da-c3b627bdca86.png)
 
-The files for this tutorial are available in the doc/tutorial directory
-:
+The files for this tutorial are available in the doc/tutorial directory:
+
 [tutorial](https://subversion.renater.fr/anonscm/svn/jtacl/trunk/jtacl/doc/tutorial/)
 
 ## Main configuration of Jtacl
