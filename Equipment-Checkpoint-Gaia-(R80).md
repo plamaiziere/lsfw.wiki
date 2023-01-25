@@ -14,7 +14,7 @@ uses an ad hoc tool writen in python which outputs rules and objects in
 JSON format to a single file.
 
 See
-<https://raw.githubusercontent.com/plamaiziere/lsfw/main/tools/checkpoint/get-ckp-policies/>
+<https://github.com/plamaiziere/lsfw/tree/main/tools/checkpoint/get-ckp-policies/>
 
 ### Configuration
 
