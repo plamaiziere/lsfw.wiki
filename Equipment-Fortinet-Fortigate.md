@@ -12,7 +12,7 @@ objects in JSON format to a single file. Objects and are retrieved via
 the Fortigate REST API.
 
 See
-<https://raw.githubusercontent.com/plamaiziere/lsfw/main/tools/fortigate/>
+<https://github.com/plamaiziere/lsfw/tree/main/tools/fortigate>
 
 ### Configuration
 
