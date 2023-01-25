@@ -73,7 +73,7 @@ Routes can be added using the [[Common routing options|Equipment-Common-Routing]
 
 #### Services objects
 
-if present, lsfw handles the service's ip adresse or FQDN as
+if present, lsfw handles the service's ip addresses or FQDN as
 destination.
 
 - UDP/TCP services
@@ -101,7 +101,10 @@ destination.
 
 - Addresses
   - host, subnet / addresses ranges
+  - FQDN address
   - external resources
+
+:information_source:Lsfw does not handle wildcard FQDN object
 
 <!-- -->
 
